@@ -1,0 +1,147 @@
+html, 
+body {
+    margin: 0;
+    padding: 0;
+    
+}
+.recent{
+    display: block;
+    text-align:center;
+    margin-bottom: 30px;
+}
+#pic{
+    width: 30px;
+    border-radius: 100%;
+}
+.head {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    padding: 0 20px;               
+}
+
+.logo {
+    display: flex;
+    align-items: center; 
+    gap: 10px;           
+}
+
+.nav {
+    display: flex;
+    gap: 20px; 
+}
+
+.container1{
+    
+  
+    color: black;
+    padding: 30px 20px 10px 20px;
+    
+}
+.dp{
+    border-radius: 3px;
+  width:100%;
+    height: 200px;      
+    object-fit: cover;  
+    display: block;  
+}
+.cont{
+   border:none;
+     margin:20px; 
+    
+}
+
+p{
+   
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 125%;
+letter-spacing: 0%;
+
+}
+.view{
+    display: block;
+font-weight: 700;
+letter-spacing: 0%;
+text-align: center;
+text-decoration: underline;
+margin: 30px 0px;
+}
+.foot{
+    color:white;
+    background: #202020;
+text-align: center;
+padding-top:5px;
+padding-bottom: 10px;
+margin: 0;
+}
+h4{
+    margin-bottom: 0px;
+}
+.foot p {
+  margin: 4px 0 0 0;
+}
+.toggle{
+    display: none;
+}
+@media(min-width:800px){
+    body{
+        display: grid;
+      grid-template-columns: repeat(12,1fr);
+  
+      grid-template-areas: "head head head head head head head head head head head head"
+            "container1 container1 container1 container1 container1 container1 container1 container1 container1 container1 container1 container1"
+            "recent recent recent recent recent recent recent recent recent recent recent recent"
+            "cont1 cont1 cont1 cont1 cont2 cont2 cont2 cont2 cont3 cont3 cont3 cont3"
+               "cont4 cont4 cont4 cont4 cont5 cont5 cont5 cont5 cont6 cont6 cont6 cont6"
+            "view view view view view view view view view view view view"
+            "foot foot foot foot foot foot foot foot foot foot foot foot"
+      ;
+    }
+    .head{
+        grid-area: head;
+    }
+    .cont1{
+        grid-area: cont1;
+    }
+     .cont2{
+        grid-area: cont2;
+    }
+     .cont3{
+        grid-area: cont3;
+    }
+      .cont4{
+        grid-area: cont4;
+    }
+     .cont5{
+        grid-area: cont5;
+    }
+     .cont6{
+        grid-area: cont6;
+    }
+    .foot{
+        grid-area: foot;
+    }
+    .container1{
+        grid-area: container1;
+    }
+    .view{
+        grid-area: view;
+    }
+     .cont img.dp {
+    width: 100%;       
+    height: 200px;      
+    object-fit: cover;  
+    display: block; 
+    border-radius: 3px;    
+  }
+    /* .toggle{
+        display: block;
+    } */
+    .recent{
+   grid-area:recent;
+   margin-bottom: 10px;
+   margin-top: 20px;
+}
+    }
